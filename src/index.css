@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+
+    --color-main: #FF91AF;
+
+}
+
+@layer components {
+    .container {
+        @apply p-[1rem] sm:p-[2rem] items-center mx-auto
+    }
+
+    .active {
+        @apply relative after:content-[''] after:w-full after:h-[2px] after:absolute after:bg-main after:bottom-[-2px] after:left-0
+    }
+}
